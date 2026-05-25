@@ -1,0 +1,5 @@
+system,tank_rate,tank_rate_sd,wins_lost,wins_lost_sd,parity_worst_pick
+pre2019,0.542,0.066,3.108,0.372,0.72
+flat2019,0.433,0.024,2.494,0.106,0.616
+reform321,0.268,0.022,1.539,0.09,0.532
+wheel,0.157,0.039,0.908,0.2,0.301
